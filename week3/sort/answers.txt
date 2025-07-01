@@ -1,0 +1,13 @@
+sort1 uses: Bubble sort
+
+How do you know?: In the worst case it has the most runtime. In the best case it has the lest runtime among all 3.
+
+sort2 uses: Merge Sort
+
+How do you know?: In all the cases it had the least runtime except for the sorted ones.
+Also it takes the same amount of time for the same number of number prearraged in the 3 ways.
+
+sort3 uses: Selection sort
+
+How do you know?: It uses almost the same time in all the 3 prearrangemnets(idicates it has n^2 time complexity). In the worst cases it is
+faster than sort1.
