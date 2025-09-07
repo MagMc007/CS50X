@@ -1,0 +1,8 @@
+.container {
+    width: 10%;
+    height: 92%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 30px;
+}

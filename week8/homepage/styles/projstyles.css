@@ -1,0 +1,34 @@
+.proj-container {
+    height: 92%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+
+.proj {
+    height: 420px;
+    border: 1px solid rgb(223, 216, 216);
+    border-radius: 20px;
+    border-radius: 10px;
+    margin: 10px;
+    z-index: 10;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.proj-img img {
+
+    width: 100%;
+    height: 70%;
+    z-index: 1;
+    margin-bottom: 20px;
+}
+
+.proj-name {
+    font-size: 15px;
+}

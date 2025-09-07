@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="stylesheet" href="./styles/constyles.css">
+</head>
+
+
+
+<body>
+    <nav class="navbar">
+        <div class="name">
+            <a href="index.html"> <img src="./images/mag.png" alt="mag"></a>
+        </div>
+        <div class="links">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact me</a></li>
+            </ul>
+        </div>
+        <div class="mode">
+            Light
+            <label class="switch">
+                <input type="checkbox" id="modeToggle">
+                <span class="slider round"></span>
+            </label>
+            Dark
+        </div>
+    </nav>
+    <div class="container">
+        <a
+            href="https://www.linkedin.com/in/merga-mekonnen-a524502a0?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B9ms35N0%2BTZOTaVmi3tgYog%3D%3D">
+            <img src="https://cdn-icons-png.flaticon.com/128/3536/3536505.png" alt="">
+        </a>
+        <a href="https://github.com/MagMc007">
+            <img src="https://cdn-icons-png.flaticon.com/128/4926/4926624.png" alt="">
+        </a>
+        <a href="https://x.com/Merga132555">
+            <img src="https://cdn-icons-png.flaticon.com/128/5968/5968830.png" alt="">
+        </a>
+        <a href="https://youtube.com/@mergashasho?si=XtEym741kVgUMize">
+            <img src="https://cdn-icons-png.flaticon.com/128/3669/3669688.png" alt="">
+        </a>
+    </div>
+
+    <script>
+        const toggle = document.getElementById('modeToggle');
+        toggle.addEventListener('change', () => {
+            document.body.classList.toggle('dark-mode');
+        });
+    </script>
+</body>
+
+</html>
