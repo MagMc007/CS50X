@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <title>Trivia!</title>
+    <script>
+        // TODO: Add code to check answers to questions
+        document.addEventListener("DOMContentLoaded", () => {
+            const answer = 'Sunderland';
+            const buttons = document.querySelectorAll('.answer');
+            const stat = document.querySelector('.responsechoice');
+            buttons.forEach((button) => {
+                button.addEventListener("click", () => {
+                    if (button.value === answer) {
+                        stat.innerHTML = "👍Correct!";
+                        stat.style.backgroundColor = "#90EE90";
+                        setTimeout(() => {
+                            stat.innerHTML = "";
+                        }, 2000);
+                    }
+                    else {
+                        stat.innerHTML = "👎Incorrect!";
+                        stat.style.backgroundColor = "#FF7F7F";
+                        setTimeout(() => {
+                            stat.innerHTML = "";
+                        }, 2000);
+                    }
+                })
+            });
+
+            const freeanswer = 'vatican city';
+            const checkans = document.querySelector('.freeans');
+            const statinp = document.querySelector('.responseinp');
+            let input = document.querySelector('input');
+
+
+
+            checkans.addEventListener("click", () => {
+                let userans = input.value;
+                if (userans.trim().toLowerCase() === freeanswer) {
+                    statinp.innerHTML = "👍Correct!";
+                    statinp.style.backgroundColor = "#90EE90";
+                    setTimeout(() => {
+                        statinp.innerHTML = "";
+                        input.value = "";
+                    }, 2000);
+                }
+                else {
+                    statinp.innerHTML = "👎Incorrect!";
+                    statinp.style.backgroundColor = "#FF7F7F";
+                    setTimeout(() => {
+                        statinp.innerHTML = "";
+                        input.value = "";
+                    }, 2000);
+                }
+            });
+        });
+
+    </script>
+</head>
+
+<body>
+    <div class="header">
+        <h1>Trivia!</h1>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>Part 1: Multiple Choice </h2>
+            <hr>
+            <!-- TODO: Add multiple choice question here -->
+            <h3>Which football club among the following is <b>not</b> in the big 6 of the English Premier league?</h3>
+            <button type="submit" class="answer" value="Manchester City">Manchester City</button>
+            <button type="submit" class="answer" value="Manchester United">Manchester United</button>
+            <button type="submit" class="answer" value="Tottenham Hotspur">Tottenham Hotspur</button>
+            <button type="submit" class="answer" value="Sunderland">Sunderland</button>
+            <button type="submit" class="answer" value="Arsenal">Arsenal</button>
+            <button type="submit" class="answer" value="Chelsea">Chelsea</button>
+            <p class="responsechoice"></p>
+        </div>
+
+        <div class="section">
+            <h2>Part 2: Free Response</h2>
+            <hr>
+            <!-- TODO: Add free response question here -->
+            <h3>What is the smallest country in the world by land area?</h3>
+            <input type="text">
+            <button type="submit" class="freeans">check answer</button>
+            <p class="responseinp"></p>
+        </div>
+    </div>
+</body>
+
+</html>
